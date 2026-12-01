@@ -1,0 +1,12 @@
+# Pacotes gerados para o CurseForge
+*.zip
+
+# Dados salvos do jogo, caso sejam copiados para cá
+WTF/
+SavedVariables/
+
+# Sistema e editores
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

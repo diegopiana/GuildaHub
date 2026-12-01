@@ -1,0 +1,20 @@
+## Interface: 16001
+## Title: GuildaHub
+## Notes: Ferramentas exclusivas da guilda: roster com funções, banco de profissões e procura de grupo.
+## Author: Diego
+## Version: 0.1.1
+## SavedVariables: GuildaHubDB
+## SavedVariablesPerCharacter: GuildaHubCharDB
+## IconTexture: Interface\Icons\INV_Misc_GroupNeedMore
+## AddonCompartmentFunc: GuildaHub_OnAddonCompartmentClick
+
+Core.lua
+Data.lua
+Comm.lua
+Guild.lua
+Profile.lua
+LFG.lua
+UI.lua
+Tabs\Roster.lua
+Tabs\Professions.lua
+Tabs\LFG.lua
